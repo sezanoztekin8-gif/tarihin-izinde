@@ -45,7 +45,7 @@ kontrol eder, **ertesi günün** videosunu yükleyip saat 18:00'e zamanlar.
     - Kopyayı küçült: `ffmpeg -i son.mp4 -c:v libx264 -crf 23 -preset veryfast -c:a copy -movflags +faststart yayin.mp4` (< 100 MB, tercihen < 15 MB).
     - `yayin` dalına `<tarih>.mp4` olarak ekle ve push et (çalışma ağacını değiştirmeden):
       ```
-      git fetch origin yayin
+      git fetch origin +yayin:refs/remotes/origin/yayin
       h=$(git hash-object -w yayin.mp4)
       t=$( (git ls-tree origin/yayin; printf '100644 blob %s\t<tarih>.mp4\n' $h) | git mktree)
       c=$(git commit-tree $t -p origin/yayin -m "Video <tarih>")
