@@ -4,7 +4,12 @@
 |---|---|---|---|
 | 2026-12-13 | Tutankamon'un göktaşı demiri hançeri | yüklendi, zamanlandı | 7DVvsPVUzNk |
 | 2026-12-14 | Göbeklitepe | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-14.mp4`) | |
-| 2026-12-15 | Derinkuyu yeraltı şehri | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-15.mp4`); kullanıcıya gösterildi, beğenmezse değişecek | |
+| 2026-12-15 | Derinkuyu yeraltı şehri | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-15.mp4`); kullanıcıya gönderildi | |
+| 2026-12-16 | Antikythera düzeneği | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-16.mp4`); kullanıcıya gönderildi | |
+| 2026-12-17 | Toprak (Terracotta) Ordusu | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-17.mp4`); kullanıcıya gönderildi | |
+| 2026-12-18 | Likurgos kadehi | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-18.mp4`); kullanıcıya gönderildi | |
+| 2026-12-19 | Pompeii ekmeği | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-19.mp4`); kullanıcıya gönderildi | |
+| 2026-12-20 | Piri Reis haritası | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-20.mp4`); kullanıcıya gönderildi | |
 
 Daha önce yayınlanan (tekrar etme): Mısır piramitleri nasıl yapıldı.
 
@@ -20,3 +25,38 @@ Daha önce yayınlanan (tekrar etme): Mısır piramitleri nasıl yapıldı.
 - tags: derinkuyu, yeraltı şehri, kapadokya, nevşehir, tarih, arkeoloji, gizem, anadolu, shorts
 - category_id 27, made_for_kids false, privacy private, publish_at 2026-12-15T18:00:00+03:00
 - kaynaklar: en.wikipedia.org/wiki/Derinkuyu_Underground_City, history.com/articles/derinkuyu-turkey-underground-city, engineersireland.ie (Engineers Journal, Derinkuyu yazısı)
+
+## 2026-12-16 yükleme bilgisi
+- title: `Denizin dibinden 2000 yıllık bilgisayar çıktı! #shorts | elevenlabs.io`
+- description: `1901'de sünger avcıları batık bir gemiden paslı bir tunç parçası çıkardı: içinde onlarca dişli vardı. Sence onu kim yaptı?` + boş satır + `Seslendirme: elevenlabs.io` + boş satır + `#shorts #tarih #antikythera #arkeoloji #gizem`
+- tags: antikythera, antikythera düzeneği, antik teknoloji, antik yunan, tarih, arkeoloji, gizem, bilim tarihi, shorts
+- category_id 27, made_for_kids false, privacy private, publish_at 2026-12-16T18:00:00+03:00
+- kaynaklar: computerhistory.org/revolution/calculators/1/42, history.com/news/antikythera-mechanism-ancient-computer-secrets, scientificamerican.com/article/unique-marvel-of-ancient/
+
+## 2026-12-17 yükleme bilgisi
+- title: `Kuyu kazarken topraktan insan kafası çıktı! #shorts | elevenlabs.io`
+- description: `1974'te Çin'de kuyu kazan çiftçiler binlerce askerlik Toprak Ordusu'na ulaştı. Sence imparatorun açılmayan mezarında ne var?` + boş satır + `Seslendirme: elevenlabs.io` + boş satır + `#shorts #tarih #terracotta #çin #arkeoloji`
+- tags: toprak ordusu, terracotta, terracotta askerleri, çin, imparator, arkeoloji, tarih, gizem, shorts
+- category_id 27, made_for_kids false, privacy private, publish_at 2026-12-17T18:00:00+03:00
+- kaynaklar: history.com/topics/ancient-china/xian-tombs, history.com/news/5-things-you-may-not-know-about-the-terra-cotta-army, pmc.ncbi.nlm.nih.gov/articles/PMC7319949, chemistryworld.com/features/flowing-rivers-of-mercury/8122.article
+
+## 2026-12-18 yükleme bilgisi
+- title: `Bu yeşil kadeh bir anda kan kırmızı oluyor! #shorts | elevenlabs.io`
+- description: `1600 yıllık Likurgos kadehi önden yeşil, arkadan ışık vurunca kırmızı görünüyor. Sence Romalılar bunu nasıl yaptı?` + boş satır + `Seslendirme: elevenlabs.io` + boş satır + `#shorts #tarih #roma #likurgos #bilim`
+- tags: likurgos kadehi, lycurgus cup, roma, roma imparatorluğu, antik cam, nanoteknoloji, british museum, tarih, gizem, shorts
+- category_id 27, made_for_kids false, privacy private, publish_at 2026-12-18T18:00:00+03:00
+- kaynaklar: en.wikipedia.org/wiki/Lycurgus_Cup, smithsonianmag.com (This 1,600-Year-Old Goblet...), phys.org/news/2013-08-goblet-ancient-romans-nanotechnology
+
+## 2026-12-19 yükleme bilgisi
+- title: `Fırına girdi, 2000 yıl sonra çıktı: Pompeii ekmeği #shorts | elevenlabs.io`
+- description: `Vezüv patlayınca fırındaki ekmekler kömürleşip bugüne ulaştı. Sence tadı nasıldı?` + boş satır + `Seslendirme: elevenlabs.io` + boş satır + `#shorts #tarih #pompeii #roma #vezüv`
+- tags: pompeii, pompei, pompeii ekmeği, vezüv, herculaneum, antik roma, arkeoloji, tarih, shorts
+- category_id 27, made_for_kids false, privacy private, publish_at 2026-12-19T18:00:00+03:00
+- kaynaklar: en.wikipedia.org/wiki/Herculaneum_loaf, nunc.ch/en/can-pompeiis-bread-be-recreated/, nationalgeographic.com
+
+## 2026-12-20 yükleme bilgisi
+- title: `Eski bir deri parçasından Amerika çıktı! #shorts | elevenlabs.io`
+- description: `Piri Reis'in 1513'te çizdiği harita 1929'da Topkapı Sarayı'nda bulundu, büyük kısmı hâlâ kayıp. Sence kayıp parça nerede?` + boş satır + `Seslendirme: elevenlabs.io` + boş satır + `#shorts #tarih #pirireis #osmanlı #harita`
+- tags: piri reis, piri reis haritası, osmanlı, topkapı sarayı, yavuz sultan selim, denizcilik, tarih, gizem, shorts
+- category_id 27, made_for_kids false, privacy private, publish_at 2026-12-20T18:00:00+03:00
+- kaynaklar: en.wikipedia.org/wiki/Piri_Reis_map, en.wikisource.org/wiki/Piri_Reis'_Map, u.osu.edu/wagner.19/maps-to-know/1513-piri-reis

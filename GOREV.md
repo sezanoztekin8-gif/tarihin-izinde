@@ -21,23 +21,29 @@ kontrol eder, **ertesi günün** videosunu yükleyip saat 18:00'e zamanlar.
    `public` olduğunu kontrol et; hâlâ `private` olan varsa kullanıcıya bildir.
    Sonra `yayin_takvimi.md` oku. **Yüklenmeyi bekleyen hazır video varsa yalnızca en erken tarihli olanı yükle** (adım 9-10), yeni video yapma.
 3. Yoksa hedef tarih = takvimdeki son tarihten sonraki gün (en erken yarın). Son tarih bugünden 2 günden fazla ilerideyse bir şey yapma.
-4. Ses kredisi: `account_get_usage`. Metin sınırı = min(330, kalan kredi // kredi yenilenene kadar gereken video sayısı).
-   1 karakter ≈ 1 kredi. Sınır 230'un altındaysa dur ve bildir.
+4. Ses kredisi: `account_get_usage` (1 karakter ≈ 1 kredi). Kullanıcı 12.12.2026'da **30-40 saniyelik** video istedi:
+   metin 420-490 karakter. Kalan kredi 420'nin altındaysa dur ve bildir; videoyu kendiliğinden kısaltma ya da
+   başka sese geçme (karar kullanıcının).
 5. Konu: takvimde olmayan bir tarih / antik çağ konusu. Her bilgiyi en az 2 güvenilir kaynaktan doğrula
    (müze, UNESCO, üniversite, hakemli yayın). Teoriyi "bir teoriye göre" diye söyle. Kaynakları takvime yaz.
-6. Metin: ilk 3 saniyede merak uyandıran kanca, kısa cümleler, sonda soru + "Yorumlara yaz!". Sayıları yazıyla yaz.
+6. Metin: **ilk 3 saniye her şey** (kullanıcının en çok önem verdiği şey): izleyiciyi "devamında ne olacak?" dedirten
+   şaşırtıcı bir olayla başla (ör. "Fırıncı ekmeği fırına koydu... ve bir daha alamadı!"), ilk karede büyük yazı ve hareket
+   olsun. Kısa cümleler, sonda soru. Sayıları yazıyla yaz.
 7. Ses: `creative_generate_speech`, voice_id `TjttUIReS7ilMpFyC37H` (Mustafa), model `eleven_v4`,
    metnin başına `[excited]`, generations_count 1, **tek çağrı** (tekrar çağırmak yeniden kredi harcar).
-   `creative_get_flow_run_status` ile indirme adresini ve kelime zamanlarını al, `curl` ile `<iş>/ses.mp3` olarak indir.
+   `creative_get_flow_run_status` ile indirme adresini ve kelime zamanlarını al, `curl` ile `<iş>/ses_ana.mp3` olarak indir.
 8. Video (1080x1920, 30 fps):
-   - `pip install bpy==5.3.1 opencv-python-headless numpy scipy pillow`; yazı tipleri Anton ve Poppins
+   - `pip install bpy==5.3.1 cairocffi opencv-python-headless numpy scipy pillow`; yazı tipleri Anton ve Poppins
      (`/usr/share/fonts/truetype/google-fonts`).
    - 3B sahneler: `videolar/sahneler.py` örnek. Yeni video için `videolar/<tarih>/` altında yeni dosya yaz
      (`motor/lib.py`, `motor/model.py` kullan). Önce `ONIZ=1` ön izleme yap, karelere bak, sonra tam render:
      `PLATE=<iş>/plate python3 sahneler.py <ad>`.
-   - Kurgu: `motor/kurgu.py` motoru, şablon `videolar/v2.py` (altyazılar = kelime zamanları). İlk kare dikkat çekici olsun.
+   - Kurgu: `motor/seri.py` + `motor/kurgu.py`; en güncel şablon `videolar/2026-12-16` ... `2026-12-20`
+     (`sahne.py` 3B sahneler, `video.py` kurgu, `anlatim.json` ses dizilimi). İlk kare dikkat çekici olsun.
+   - Ses dosyasından anlatım: `<iş>/ses_ana.mp3` + `anlatim.json` (kelime zamanları) ->
+     `python3 motor/anlatim.py <anlatim.json> <iş>`; sonra `python3 videolar/<tarih>/video.py <iş>` -> `<iş>/son.mp4`
+     (müzik ve karışım içinde). Deneme karesi: `--t=1.2 --t=3.4`.
    - Tam render'dan önce `--t=saniye` ile deneme kareleri çiz ve bak.
-   - Müzik + karışım: `motor/ayar_ornek.json` gibi bir ayar yaz; `python3 motor/ses.py <ayar.json> <iş>` -> `<iş>/son.mp4`.
 9. Kontrol: ffmpeg hatasız çözüyor, süre doğru, ~-14 LUFS, tepe < -1 dB, kontak sayfası gözle bakıldı.
    Ses dinlenemez; mümkünse yazıya döküp metinle karşılaştır (sherpa-onnx whisper-small, GitHub
    k2-fsa/sherpa-onnx "asr-models" sürümü).
