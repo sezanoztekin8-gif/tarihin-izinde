@@ -1,0 +1,9 @@
+{
+  "sure": 19.0,
+  "kesmeler": [3.0, 6.5, 10.0, 14.0],
+  "vurgular": [[0.0, "buum"], [6.6, "davul"], [10.1, "cin"]],
+  "ortam": [[0.0, 6.5, "ruzgar"], [10.0, 4.0, "ates"]],
+  "dizi": "minor",
+  "bolumler": [[0.0, "yuce"], [3.0, "gizem"], [10.0, "ritim"]],
+  "finale": 14.0
+}

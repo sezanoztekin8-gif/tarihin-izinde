@@ -1,5 +1,5 @@
 # Özgün müzik + efekt sentezi (telifsiz) ve anlatımla karıştırma.
-# Kullanım: python3 ses.py <v1|v2> <iş klasörü>   (<iş>/ses.mp3 varsa anlatım eklenir, <iş>/out/goruntu.mp4 ile birleşir)
+# Kullanım: python3 ses.py <v1|v2|ayar.json> <iş klasörü>   (<iş>/ses.mp3 varsa anlatım eklenir, <iş>/out/goruntu.mp4 ile birleşir)
 import os, sys, json, subprocess, wave
 import numpy as np
 from scipy.signal import butter, sosfilt, fftconvolve, lfilter
@@ -255,6 +255,24 @@ def video2(fx):
     return sure, muzik(sure, dizi, bol, 40.73)
 
 
+def genel(fx, a):
+    """yeni videolar: ayarlar JSON'dan (örnek: motor/ayar_ornek.json)"""
+    sure = a['sure']
+    for t in a.get('kesmeler', []):
+        ekle(fx, t - 0.3, vus(), 0.22, rg.uniform(-0.3, 0.3))
+    for t, tur in a.get('vurgular', []):
+        if tur == 'buum': ekle(fx, t, buum(2.8), 0.7)
+        elif tur == 'davul': ekle(fx, t, davul(60, 1.2, 0.8), 0.45)
+        elif tur == 'cin': cin(fx, t, 0.14)
+        elif tur == 'ors': ors_sesi(fx, t, 0.5)
+        else: ekle(fx, t, vus(0.8), 0.22)
+    for t0, d, tur in a.get('ortam', []):
+        if tur == 'ates': ates_sesi(fx, t0, d, 0.2)
+        else: ruzgar(fx, t0, d, 0.32, 0.2)
+    dizi = {'hicaz': [0, 1, 4, 5, 7, 8, 10], 'minor': [0, 2, 3, 5, 7, 8, 10]}[a.get('dizi', 'minor')]
+    return sure, muzik(sure, dizi, [tuple(b) for b in a['bolumler']], a['finale'])
+
+
 KONUSMA = {'v1': [(0.23, 46.95)], 'v2': [(0.23, 44.07)]}
 
 
@@ -270,10 +288,10 @@ def yaz_wav(yol, x):
 
 def main(ad, IS):
     global N
-    SURELER = {'v1': 49.2, 'v2': 46.4}
-    N = int(SR * SURELER[ad])
+    ayar = json.load(open(ad)) if ad.endswith('.json') else None
+    N = int(SR * (ayar['sure'] if ayar else {'v1': 49.2, 'v2': 46.4}[ad]))
     fx = np.zeros((N, 2))
-    sure, mz = (video1 if ad == 'v1' else video2)(fx)
+    sure, mz = genel(fx, ayar) if ayar else (video1 if ad == 'v1' else video2)(fx)
     mz = yanki(mz, 2.6, 0.55, 0.35); fx = yanki(fx, 1.4, 0.3, 0.18)
     rms = lambda x: np.sqrt(np.mean(x ** 2))
     mz *= 0.062 / rms(mz); fx *= 0.034 / rms(fx)
@@ -289,7 +307,7 @@ def main(ad, IS):
         duck = 1 - 0.65 * np.clip(env / 0.05, 0, 1)
     else:
         an = np.zeros(N); duck = np.ones(N)
-        for a_, b_ in KONUSMA[ad]:
+        for a_, b_ in KONUSMA.get(ad, [(0.2, sure - 2.0)]):
             duck[int(a_ * SR):int(b_ * SR)] = 0.55
         duck = lfilter([1 - np.exp(-1 / (SR * .12))], [1, -np.exp(-1 / (SR * .12))], duck - 1) + 1
     mix = (mz + fx) * duck[:, None] + an[:, None]
