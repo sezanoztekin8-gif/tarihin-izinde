@@ -3,6 +3,9 @@
 Kullanıcının isteği (12.12.2026, sohbette): **her gün 1 video, saat 18:00 (Europe/Istanbul), sormadan paylaş.**
 Kanal: YouTube "TARİHİN İZİNDE" (Windsor.ai youtube hesabı `143151`). Kullanıcıyla Türkçe konuş.
 
+Görev her gün **18:07**'de çalışır (kullanıcı 11:00 civarı bir saat istemiyor). Bugünün videosunun yayınlandığını
+kontrol eder, **ertesi günün** videosunu yükleyip saat 18:00'e zamanlar.
+
 ## Kesin kurallar
 - Yalnızca ücretsiz araçlar. Paket, abonelik, kredi satın alma yok. `muapi_*` (Clodu) araçlarını kullanma.
 - Yalnızca bu kanala yükle. Başka hesaplara (Instagram, TikTok) dokunma. Mevcut videoları silme, değiştirme.
