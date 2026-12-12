@@ -10,6 +10,7 @@
 | 2026-12-18 | Likurgos kadehi | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-18.mp4`); kullanıcıya gönderildi | |
 | 2026-12-19 | Pompeii ekmeği | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-19.mp4`); kullanıcıya gönderildi | |
 | 2026-12-20 | Piri Reis haritası | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-20.mp4`); kullanıcıya gönderildi | |
+| 2026-12-21 | Sezar ve korsanlar (55 sn hikâye) | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-21.mp4`); kullanıcıya gönderildi | |
 
 Daha önce yayınlanan (tekrar etme): Mısır piramitleri nasıl yapıldı.
 
@@ -60,3 +61,10 @@ Daha önce yayınlanan (tekrar etme): Mısır piramitleri nasıl yapıldı.
 - tags: piri reis, piri reis haritası, osmanlı, topkapı sarayı, yavuz sultan selim, denizcilik, tarih, gizem, shorts
 - category_id 27, made_for_kids false, privacy private, publish_at 2026-12-20T18:00:00+03:00
 - kaynaklar: en.wikipedia.org/wiki/Piri_Reis_map, en.wikisource.org/wiki/Piri_Reis'_Map, u.osu.edu/wagner.19/maps-to-know/1513-piri-reis
+
+## 2026-12-21 yükleme bilgisi
+- title: `Korsanlar fidye istedi, rehine kahkaha attı! #shorts | elevenlabs.io`
+- description: `Korsanların kaçırdığı genç bir Romalı, istenen fidyeyi az bulup yükseltti. Sence korsanlar onu tanısaydı ne yapardı?` + boş satır + `Seslendirme: elevenlabs.io` + boş satır + `#shorts #tarih #korsan #roma #antiktarih`
+- tags: julius sezar, sezar, korsanlar, roma imparatorluğu, antik roma, ege denizi, milet, bergama, tarih, tarihi hikaye, shorts
+- category_id 27, made_for_kids false, privacy private, publish_at 2026-12-21T18:00:00+03:00
+- kaynaklar: livius.org/sources/content/plutarch/plutarchs-caesar/caesar-and-the-pirates/, penelope.uchicago.edu (Plutarkhos, Caesar), history.com/articles/julius-caesar-pirate-kidnap-legend
