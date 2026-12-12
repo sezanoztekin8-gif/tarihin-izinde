@@ -16,6 +16,8 @@ kontrol eder, **ertesi günün** videosunu yükleyip saat 18:00'e zamanlar.
 - Sesi olmayan veya kontrolü geçmeyen videoyu yayınlama.
 
 ## Her çalışmada
+Yeni video yapacaksan önce `.claude/skills/tarih-shorts/SKILL.md` kontrol listesini oku (bu dosyayla çelişirse bu dosya geçerli).
+
 1. Depoyu klonla (herkese açık). Yazma için `add_repo` (sezanoztekin8-gif/tarihin-izinde, access push).
 2. Önce Windsor `get_data` (youtube, 143151; alanlar `video_title`, `privacy_status`) ile yayın saati geçmiş videoların
    `public` olduğunu kontrol et; hâlâ `private` olan varsa kullanıcıya bildir.
