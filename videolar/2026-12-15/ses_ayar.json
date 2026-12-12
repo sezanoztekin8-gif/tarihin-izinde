@@ -1,0 +1,9 @@
+{
+  "sure": 19.4,
+  "kesmeler": [2.35, 4.75, 7.3, 10.0, 12.0, 14.85],
+  "vurgular": [[0.35, "davul"], [0.95, "davul"], [1.45, "buum"], [7.35, "cin"], [13.9, "buum"], [14.9, "davul"]],
+  "ortam": [[0.0, 4.7, "ates"], [4.75, 2.5, "ruzgar"], [14.85, 4.5, "ruzgar"]],
+  "dizi": "hicaz",
+  "bolumler": [[0.0, "gizem"], [2.35, "yuce"], [4.75, "sakin"], [7.3, "ritim"], [12.0, "gizem"], [14.85, "yuce"]],
+  "finale": 17.6
+}
