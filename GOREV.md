@@ -14,7 +14,9 @@ Kanal: YouTube "TARİHİN İZİNDE" (Windsor.ai youtube hesabı `143151`). Kulla
 
 ## Her çalışmada
 1. Depoyu klonla (herkese açık). Yazma için `add_repo` (sezanoztekin8-gif/tarihin-izinde, access push).
-2. `yayin_takvimi.md` oku. **Yüklenmeyi bekleyen hazır video varsa yalnızca onu yükle** (adım 9-10), yeni video yapma.
+2. Önce Windsor `get_data` (youtube, 143151; alanlar `video_title`, `privacy_status`) ile yayın saati geçmiş videoların
+   `public` olduğunu kontrol et; hâlâ `private` olan varsa kullanıcıya bildir.
+   Sonra `yayin_takvimi.md` oku. **Yüklenmeyi bekleyen hazır video varsa yalnızca onu yükle** (adım 9-10), yeni video yapma.
 3. Yoksa hedef tarih = takvimdeki son tarihten sonraki gün (en erken yarın). Son tarih bugünden 2 günden fazla ilerideyse bir şey yapma.
 4. Ses kredisi: `account_get_usage`. Metin sınırı = min(330, kalan kredi // kredi yenilenene kadar gereken video sayısı).
    1 karakter ≈ 1 kredi. Sınır 230'un altındaysa dur ve bildir.
