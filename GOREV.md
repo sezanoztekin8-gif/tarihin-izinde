@@ -53,7 +53,10 @@ kontrol eder, **ertesi günün** videosunu yükleyip saat 18:00'e zamanlar.
       ```
     - Windsor `execute_action` youtube `upload_video`: video_url
       `https://raw.githubusercontent.com/sezanoztekin8-gif/tarihin-izinde/yayin/<tarih>.mp4`,
-      title (en fazla 100 karakter, içinde **"elevenlabs.io"** olmalı), kısa açıklama + "Seslendirme: elevenlabs.io",
-      tags, category_id "27", made_for_kids false, privacy_status "private",
+      title (en fazla 100 karakter, içinde **"elevenlabs.io"** olmalı).
+      **Açıklama ve etiket her videoda zorunlu:** açıklama = 1-2 cümle merak uyandıran özet + izleyiciye soru +
+      "Seslendirme: elevenlabs.io" + 4-5 hashtag (#shorts #tarih ...); tags = konuyla ilgili 7-12 Türkçe etiket.
+      Video `publish_at` saatinde kendiliğinden **herkese açık** olur (o ana kadar private görünmesi normaldir).
+      category_id "27", made_for_kids false, privacy_status "private",
       publish_at "<tarih>T18:00:00+03:00". Hata alırsan aynı videoyu körlemesine tekrar yükleme; önce kanalda var mı bak.
 11. `yayin_takvimi.md` güncelle (durum, video kimliği), kodu ve takvimi `main`'e commit + push et.
