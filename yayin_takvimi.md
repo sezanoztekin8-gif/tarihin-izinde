@@ -2,8 +2,8 @@
 
 | Tarih | Konu | Durum | Video kimliği |
 |---|---|---|---|
-| 2026-12-13 | Tutankamon'un göktaşı demiri hançeri | yüklendi, zamanlandı | 7DVvsPVUzNk |
-| 2026-12-14 | Göbeklitepe | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-14.mp4`) | |
+| 2026-12-13 | Tutankamon'un göktaşı demiri hançeri | yayında (18:00'de herkese açık oldu) | 7DVvsPVUzNk |
+| 2026-12-14 | Göbeklitepe | yüklendi, zamanlandı | -bCqZslZQa0 |
 | 2026-12-15 | Derinkuyu yeraltı şehri | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-15.mp4`); kullanıcıya gönderildi | |
 | 2026-12-16 | Antikythera düzeneği | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-16.mp4`); kullanıcıya gönderildi | |
 | 2026-12-17 | Toprak (Terracotta) Ordusu | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-17.mp4`); kullanıcıya gönderildi | |
