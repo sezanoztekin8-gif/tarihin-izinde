@@ -5,8 +5,8 @@
 | 2026-12-13 | Tutankamon'un göktaşı demiri hançeri | yayında (18:00'de herkese açık oldu) | 7DVvsPVUzNk |
 | 2026-12-14 | Göbeklitepe | yayında (18:00'de herkese açık oldu) | -bCqZslZQa0 |
 | 2026-12-15 | Derinkuyu yeraltı şehri | yayında (18:00'de herkese açık oldu) | UrNtPIjf43M |
-| 2026-12-16 | Antikythera düzeneği | yüklendi, zamanlandı | 3_0_Bjyt_Po |
-| 2026-12-17 | Toprak (Terracotta) Ordusu | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-17.mp4`); kullanıcıya gönderildi | |
+| 2026-12-16 | Antikythera düzeneği | yayında (18:00'de herkese açık oldu) | 3_0_Bjyt_Po |
+| 2026-12-17 | Toprak (Terracotta) Ordusu | yüklendi, zamanlandı | Sa3epKyvaRk |
 | 2026-12-18 | Likurgos kadehi | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-18.mp4`); kullanıcıya gönderildi | |
 | 2026-12-19 | Pompeii ekmeği | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-19.mp4`); kullanıcıya gönderildi | |
 | 2026-12-20 | Piri Reis haritası | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-20.mp4`); kullanıcıya gönderildi | |
