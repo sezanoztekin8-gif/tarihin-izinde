@@ -6,8 +6,8 @@
 | 2026-12-14 | Göbeklitepe | yayında (18:00'de herkese açık oldu) | -bCqZslZQa0 |
 | 2026-12-15 | Derinkuyu yeraltı şehri | yayında (18:00'de herkese açık oldu) | UrNtPIjf43M |
 | 2026-12-16 | Antikythera düzeneği | yayında (18:00'de herkese açık oldu) | 3_0_Bjyt_Po |
-| 2026-12-17 | Toprak (Terracotta) Ordusu | yüklendi, zamanlandı | Sa3epKyvaRk |
-| 2026-12-18 | Likurgos kadehi | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-18.mp4`); kullanıcıya gönderildi | |
+| 2026-12-17 | Toprak (Terracotta) Ordusu | yayında (18:00'de herkese açık oldu) | Sa3epKyvaRk |
+| 2026-12-18 | Likurgos kadehi | yüklendi, **18:30'a zamanlandı** (17 Aralık'ta yükleme yapılamadığı için 18:00 kaçtı) | pekefrj0les |
 | 2026-12-19 | Pompeii ekmeği | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-19.mp4`); kullanıcıya gönderildi | |
 | 2026-12-20 | Piri Reis haritası | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-20.mp4`); kullanıcıya gönderildi | |
 | 2026-12-21 | Sezar ve korsanlar (55 sn hikâye) | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-21.mp4`); kullanıcıya gönderildi | |
@@ -45,7 +45,7 @@ Daha önce yayınlanan (tekrar etme): Mısır piramitleri nasıl yapıldı.
 - title: `Bu yeşil kadeh bir anda kan kırmızı oluyor! #shorts | elevenlabs.io`
 - description: `1600 yıllık Likurgos kadehi önden yeşil, arkadan ışık vurunca kırmızı görünüyor. Sence Romalılar bunu nasıl yaptı?` + boş satır + `Seslendirme: elevenlabs.io` + boş satır + `#shorts #tarih #roma #likurgos #bilim`
 - tags: likurgos kadehi, lycurgus cup, roma, roma imparatorluğu, antik cam, nanoteknoloji, british museum, tarih, gizem, shorts
-- category_id 27, made_for_kids false, privacy private, publish_at 2026-12-18T18:00:00+03:00
+- category_id 27, made_for_kids false, privacy private, publish_at 2026-12-18T18:30:00+03:00 (görev 18:10'da çalıştığı için 18:00 geçmişti; en yakın geçerli saat seçildi)
 - kaynaklar: en.wikipedia.org/wiki/Lycurgus_Cup, smithsonianmag.com (This 1,600-Year-Old Goblet...), phys.org/news/2013-08-goblet-ancient-romans-nanotechnology
 
 ## 2026-12-19 yükleme bilgisi
