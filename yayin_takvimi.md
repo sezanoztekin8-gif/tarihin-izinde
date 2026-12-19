@@ -8,7 +8,7 @@
 | 2026-12-16 | Antikythera düzeneği | yayında (18:00'de herkese açık oldu) | 3_0_Bjyt_Po |
 | 2026-12-17 | Toprak (Terracotta) Ordusu | yayında (18:00'de herkese açık oldu) | Sa3epKyvaRk |
 | 2026-12-18 | Likurgos kadehi | yüklendi, **18:30'a zamanlandı** (17 Aralık'ta yükleme yapılamadığı için 18:00 kaçtı) | pekefrj0les |
-| 2026-12-19 | Pompeii ekmeği | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-19.mp4`); kullanıcıya gönderildi | |
+| 2026-12-19 | Pompeii ekmeği | yüklendi, **18:30'a zamanlandı** (görev 18:12'de çalıştığı için 18:00 geçmişti); 18 Aralık yayında | 92PnwZ_rNDg |
 | 2026-12-20 | Piri Reis haritası | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-20.mp4`); kullanıcıya gönderildi | |
 | 2026-12-21 | Sezar ve korsanlar (55 sn hikâye) | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-21.mp4`); kullanıcıya gönderildi | |
 
@@ -52,7 +52,7 @@ Daha önce yayınlanan (tekrar etme): Mısır piramitleri nasıl yapıldı.
 - title: `Fırına girdi, 2000 yıl sonra çıktı: Pompeii ekmeği #shorts | elevenlabs.io`
 - description: `Vezüv patlayınca fırındaki ekmekler kömürleşip bugüne ulaştı. Sence tadı nasıldı?` + boş satır + `Seslendirme: elevenlabs.io` + boş satır + `#shorts #tarih #pompeii #roma #vezüv`
 - tags: pompeii, pompei, pompeii ekmeği, vezüv, herculaneum, antik roma, arkeoloji, tarih, shorts
-- category_id 27, made_for_kids false, privacy private, publish_at 2026-12-19T18:00:00+03:00
+- category_id 27, made_for_kids false, privacy private, publish_at 2026-12-19T18:30:00+03:00 (görev 18:12'de çalıştığı için 18:00 geçmişti; en yakın geçerli saat seçildi)
 - kaynaklar: en.wikipedia.org/wiki/Herculaneum_loaf, nunc.ch/en/can-pompeiis-bread-be-recreated/, nationalgeographic.com
 
 ## 2026-12-20 yükleme bilgisi
