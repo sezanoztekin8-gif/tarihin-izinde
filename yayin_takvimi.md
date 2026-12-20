@@ -9,7 +9,7 @@
 | 2026-12-17 | Toprak (Terracotta) Ordusu | yayında (18:00'de herkese açık oldu) | Sa3epKyvaRk |
 | 2026-12-18 | Likurgos kadehi | yüklendi, **18:30'a zamanlandı** (17 Aralık'ta yükleme yapılamadığı için 18:00 kaçtı) | pekefrj0les |
 | 2026-12-19 | Pompeii ekmeği | yüklendi, **18:30'a zamanlandı** (görev 18:12'de çalıştığı için 18:00 geçmişti); 18 Aralık yayında | 92PnwZ_rNDg |
-| 2026-12-20 | Piri Reis haritası | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-20.mp4`); kullanıcıya gönderildi | |
+| 2026-12-20 | Piri Reis haritası | yüklendi, **18:30'a zamanlandı** (görev 18:12'de çalıştığı için 18:00 geçmişti); 19 Aralık yayında | R0FpgtFRpKY |
 | 2026-12-21 | Sezar ve korsanlar (55 sn hikâye) | **HAZIR, yüklenecek** (`yayin` dalında `2026-12-21.mp4`); kullanıcıya gönderildi | |
 
 Daha önce yayınlanan (tekrar etme): Mısır piramitleri nasıl yapıldı.
@@ -59,7 +59,7 @@ Daha önce yayınlanan (tekrar etme): Mısır piramitleri nasıl yapıldı.
 - title: `Eski bir deri parçasından Amerika çıktı! #shorts | elevenlabs.io`
 - description: `Piri Reis'in 1513'te çizdiği harita 1929'da Topkapı Sarayı'nda bulundu, büyük kısmı hâlâ kayıp. Sence kayıp parça nerede?` + boş satır + `Seslendirme: elevenlabs.io` + boş satır + `#shorts #tarih #pirireis #osmanlı #harita`
 - tags: piri reis, piri reis haritası, osmanlı, topkapı sarayı, yavuz sultan selim, denizcilik, tarih, gizem, shorts
-- category_id 27, made_for_kids false, privacy private, publish_at 2026-12-20T18:00:00+03:00
+- category_id 27, made_for_kids false, privacy private, publish_at 2026-12-20T18:30:00+03:00 (görev 18:12'de çalıştığı için 18:00 geçmişti; en yakın geçerli saat seçildi)
 - kaynaklar: en.wikipedia.org/wiki/Piri_Reis_map, en.wikisource.org/wiki/Piri_Reis'_Map, u.osu.edu/wagner.19/maps-to-know/1513-piri-reis
 
 ## 2026-12-21 yükleme bilgisi
